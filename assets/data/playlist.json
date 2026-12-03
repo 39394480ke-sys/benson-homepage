@@ -1,7 +1,28 @@
 {
   "source": "https://music.163.com/playlist?id=17830616987",
-  "updatedAt": "2026-12-02T16:05:30.125Z",
+  "updatedAt": "2026-12-03T20:32:10.536Z",
   "tracks": [
+    {
+      "title": "Niagara Falls",
+      "artist": "The Weeknd",
+      "album": "Hurry Up Tomorrow",
+      "cover": "https://p1.music.126.net/RP5qj76Muby1DWpX9ivScQ==/109951173144798445.jpg",
+      "url": "https://music.163.com/#/song?id=2670863320"
+    },
+    {
+      "title": "失忆",
+      "artist": "梁静茹",
+      "album": "亲亲",
+      "cover": "https://p1.music.126.net/OpFMH1NN5u3DaOUdruORlw==/109951168144462962.jpg",
+      "url": "https://music.163.com/#/song?id=254143"
+    },
+    {
+      "title": "武家坡2021",
+      "artist": "龍猛寺寬度",
+      "album": "武家坡 2021",
+      "cover": "https://p1.music.126.net/e4Y2PIsxMBbC1yx9WdbrxQ==/109951166577778160.jpg",
+      "url": "https://music.163.com/#/song?id=1891431677"
+    },
     {
       "title": "爱你但说不出口",
       "artist": "Karencici",
@@ -50,27 +71,6 @@
       "album": "陈奕迅48首选",
       "cover": "https://p1.music.126.net/t0s76hsDFRAbWCwsiZrKoQ==/109951163381543906.jpg",
       "url": "https://music.163.com/#/song?id=30569096"
-    },
-    {
-      "title": "活着多好",
-      "artist": "陈奕迅",
-      "album": "The Easy Ride",
-      "cover": "https://p1.music.126.net/42lgwYQi3buU-QEPd_Cfrw==/109951163426161787.jpg",
-      "url": "https://music.163.com/#/song?id=67307"
-    },
-    {
-      "title": "一生所愛 (電影\"西遊記大結局之仙履奇緣\"插曲)",
-      "artist": "卢冠廷",
-      "album": "港樂不息 Vol.3",
-      "cover": "https://p1.music.126.net/jTil1O7CgmupMIeREvOxuQ==/109951168163693040.jpg",
-      "url": "https://music.163.com/#/song?id=1959344200"
-    },
-    {
-      "title": "Scared 2 Be Lonely",
-      "artist": "Lil Tjay",
-      "album": "222",
-      "cover": "https://p1.music.126.net/TKFEtDI6kvQUeERI2xMPVw==/109951168734730326.jpg",
-      "url": "https://music.163.com/#/song?id=2063378636"
     }
   ]
 }
