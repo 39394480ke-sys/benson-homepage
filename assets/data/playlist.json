@@ -1,7 +1,14 @@
 {
   "source": "https://music.163.com/playlist?id=17830616987",
-  "updatedAt": "2026-12-09T04:46:44.242Z",
+  "updatedAt": "2026-12-10T08:49:54.436Z",
   "tracks": [
+    {
+      "title": "Creepin'",
+      "artist": "Metro Boomin / The Weeknd / 21 Savage",
+      "album": "HEROES & VILLAINS",
+      "cover": "https://p1.music.126.net/6eC-LxAoS5N1I_ezJLPnTA==/109951168110875713.jpg",
+      "url": "https://music.163.com/#/song?id=2003576550"
+    },
     {
       "title": "诀别书",
       "artist": "武汉星河室内合唱团",
@@ -62,15 +69,8 @@
       "title": "我爱你但是我要回家",
       "artist": "ET / Happer / 无面小生 / 口古口古",
       "album": "我爱你但是我要回家",
-      "cover": "https://p1.music.126.net/vh8xkPt0oPqcdIkS1icbcw==/109951174380470840.jpg",
+      "cover": "https://p2.music.126.net/vh8xkPt0oPqcdIkS1icbcw==/109951174380470840.jpg",
       "url": "https://music.163.com/#/song?id=2647831829"
-    },
-    {
-      "title": "碎碎念",
-      "artist": "队长",
-      "album": "碎碎念",
-      "cover": "https://p1.music.126.net/RYIrCEYzgeAD85DJ0rgOQA==/109951169256300966.jpg",
-      "url": "https://music.163.com/#/song?id=2097443876"
     }
   ]
 }
